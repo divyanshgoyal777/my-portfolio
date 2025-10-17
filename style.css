@@ -286,30 +286,22 @@ nav {
 
 .download-cv {
     margin-top: 5px;
-    background-color: #150b9b;
-    width: fit-content;
-    border: 2px solid #212e8d;
-    color: white;
-    padding: 15px 32px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
+    background: transparent;
+    border: 2px solid #00ffcc;
+    color: #00ffcc;
+    padding: 14px 30px;
     font-size: 16px;
     border-radius: 12px;
-    transition: 0.4s ease-in-out;
+    text-align: center;
+    transition: 0.3s ease-in-out;
     cursor: pointer;
-    box-shadow:
-        0 0 12px rgba(62, 76, 179, 0.7),
-        0 0 25px rgba(34, 42, 107, 0.5),
-        inset 0 0 14px rgba(91, 110, 255, 0.3);
+    width: fit-content;
 }
 
 .download-cv:hover {
-    background-color: #1d0fbf;
-    box-shadow:
-        0 0 20px rgba(59, 70, 145, 0.9),
-        0 0 40px rgba(62, 72, 141, 0.7),
-        inset 0 0 16px rgba(110, 129, 255, 0.4);
+    background: #00ffcc;
+    color: #0e0b16;
+    box-shadow: 0 0 20px #00ffcc, 0 0 40px #00ffcc;
     transform: scale(1.05);
 }
 
