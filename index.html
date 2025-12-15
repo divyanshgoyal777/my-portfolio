@@ -161,6 +161,34 @@
 
             <div class="project">
                 <div class="project-details animated-element">
+                    <h2>Portfolio</h2>
+                    <p>This is my new personal portfolio website, rebuilt from scratch using Next.js and TypeScript.
+                    It replaces my previous portfolio that was built with HTML, CSS, and JavaScript, focusing on better performance,
+                    scalability, and maintainability.</p>
+                </div>
+                <div title="Click Me!" class="card animated-element" onclick="rotateCard(this)">
+                    <div class="card-face card-front"><img loading="lazy" class="click" width="100px" src="/gif/click.gif"
+                            alt="Click Me">(Portfolio)
+                    </div>
+                    <div class="card-face card-back">
+                        <iframe src="https://portfolioofdivyansh.vercel.app/" title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen allow="controls"></iframe>
+                        <button class="card-button" onclick="rotateCard(this.parentNode)">Rotate</button>
+                        <button class="card-button">
+                            <!-- <a title="Github" target="_blank" class="card-link"
+                                href="https://github.com/divyanshgoyal777/CityFix"><img loading="lazy" width="40"
+                                    src="/svg/github.svg" alt="Github"></a> -->
+                            <a title="Open in New Tab" class="card-link" target="_blank"
+                                href="https://portfolioofdivyansh.vercel.app/"><img loading="lazy" width="40px" src="/svg/open.svg"
+                                    alt="Open"></a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-details animated-element">
                     <h2>CityFix</h2>
                     <p>CityFix is a civic-tech platform that empowers citizens to report local issues like potholes,
                         garbage dumps, or broken
